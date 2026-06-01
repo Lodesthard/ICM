@@ -216,3 +216,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files
+data/
+datasets/
+*.csv
+*.xlsx
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Jupyter notebooks
+*.ipynb
+
+# Large datasets and archives
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# Dataset metadata/DOI files
+doi-*/
