@@ -231,6 +231,9 @@ datasets/
 
 # Jupyter notebooks
 *.ipynb
+# Except TD4 and TP
+!TD4.ipynb
+!TP.ipynb
 
 # Large datasets and archives
 *.zip
